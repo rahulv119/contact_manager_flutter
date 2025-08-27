@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457382864884",
+    "project_id": "contact-manager-flutter",
+    "storage_bucket": "contact-manager-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457382864884:android:2f27b7d5422abb66c13ba1",
+        "android_client_info": {
+          "package_name": "com.example.contact_mannager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1IW3Le2w9qMfCNt40fXIbtVQzJviAHMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
